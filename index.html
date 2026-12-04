@@ -307,6 +307,10 @@
       color: var(--text-muted);
       font-size: 0.85rem;
     }
+
+    footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin-bottom: 10px; }
+    footer nav a { color: var(--text-muted); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+    footer nav a:hover { color: #38bdf8; }
   </style>
 </head>
 <body>
@@ -318,7 +322,7 @@
     <div class="trust-badges">
       <span class="trust-badge">⚡ 100% Client-Side Execution</span>
       <span class="trust-badge">🔗 Shareable Calculation URLs</span>
-      <span class="trust-badge">🔒 Zero Data Stored or Tracked</span>
+      <span class="trust-badge">🔒 Inputs Stay in Your Browser</span>
     </div>
   </header>
 
@@ -388,7 +392,14 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Setay Labs &bull; Fast, Zero-Dependency Web Utilities</p>
+    <nav aria-label="Site information">
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="/advertising-disclosure/">Advertising &amp; Affiliate Disclosure</a>
+    </nav>
+    <p>&copy; 2026 Setay Labs &bull; Free, browser-based calculators</p>
   </footer>
 </div>
 
