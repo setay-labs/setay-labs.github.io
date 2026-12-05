@@ -311,6 +311,26 @@
     footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin-bottom: 10px; }
     footer nav a { color: var(--text-muted); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
     footer nav a:hover { color: #38bdf8; }
+
+    /* HUB-CONTENT:START */
+    .hub-section { margin: 36px 0; }
+    .hub-section h2 { font-size: 1.45rem; font-weight: 800; color: #ffffff; margin-bottom: 8px; }
+    .hub-section > p { color: var(--text-muted); margin-bottom: 18px; max-width: 760px; }
+    .guides-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 720px) { .guides-grid { grid-template-columns: repeat(3, 1fr); } }
+    .guide-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; color: inherit; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .guide-card:hover { border-color: var(--card-border-focus); transform: translateY(-2px); }
+    .guide-kicker { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: #38bdf8; margin-bottom: 6px; }
+    .guide-card h3 { font-size: 1.05rem; color: #ffffff; margin-bottom: 8px; line-height: 1.35; }
+    .guide-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px; }
+    .guide-link { font-size: 0.85rem; font-weight: 600; color: #38bdf8; }
+    .editorial-box { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 22px; }
+    .editorial-box h2 { font-size: 1.3rem; color: #ffffff; margin-bottom: 10px; }
+    .editorial-box p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 12px; }
+    .editorial-box ul { padding-left: 20px; color: #cbd5e1; font-size: 0.92rem; margin-bottom: 12px; }
+    .editorial-box li { margin-bottom: 6px; }
+    .editorial-box a { color: #38bdf8; }
+    /* HUB-CONTENT:END */
   </style>
 </head>
 <body>
@@ -390,6 +410,50 @@
       <span class="tool-cta">Launch Mini-Split BTU Calculator &rarr;</span>
     </a>
   </main>
+
+<!-- HUB-SECTIONS:START -->
+  <section class="hub-section" aria-labelledby="guidesHeading">
+    <h2 id="guidesHeading">In-Depth Reference Guides</h2>
+    <p>Every calculator on Setay Labs is backed by a plain-English guide covering the underlying formulas, real-world sizing trade-offs, and primary references. <a href="/guides/" style="color:#38bdf8;">Browse all guides &rarr;</a></p>
+    <div class="guides-grid">
+      <a class="guide-card" href="/guides/lifepo4-vs-agm-off-grid-battery-sizing/">
+        <div>
+          <div class="guide-kicker">Off-Grid Solar</div>
+          <h3>LiFePO4 vs. AGM: Usable Capacity, Voltage &amp; Winter Sizing</h3>
+          <p>Why nominal amp-hours mislead buyers, how 12V/24V/48V affects wire and MPPT sizing, and how to size panels for winter peak sun hours.</p>
+        </div>
+        <span class="guide-link">Read solar guide &rarr;</span>
+      </a>
+      <a class="guide-card" href="/guides/1099-vs-w2-freelance-pricing-guide/">
+        <div>
+          <div class="guide-kicker">Workplace Finance</div>
+          <h3>1099 vs. W-2 Freelance Pricing Guide</h3>
+          <p>Why dividing a salary by 2,080 hours undercharges, how self-employment tax and utilization shape your hourly floor, and how to quote day rates.</p>
+        </div>
+        <span class="guide-link">Read freelance guide &rarr;</span>
+      </a>
+      <a class="guide-card" href="/guides/mini-split-sizing-and-installation-checklist/">
+        <div>
+          <div class="guide-kicker">HVAC &amp; Trades</div>
+          <h3>Mini-Split Sizing, Multi-Zone &amp; Electrical Checklist</h3>
+          <p>How oversizing causes short-cycling and humidity problems, when to choose single-zone vs. multi-zone, and how to read nameplate MCA/MOP ratings.</p>
+        </div>
+        <span class="guide-link">Read HVAC guide &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="hub-section editorial-box" aria-labelledby="standardsHeading">
+    <h2 id="standardsHeading">How Setay Labs Calculators Are Built and Verified</h2>
+    <p>Setay Labs builds independent, browser-based planning calculators for electrical, HVAC, and freelance finance decisions where guesswork gets expensive. Instead of hiding formulas behind lead-capture forms or vague rules of thumb, every tool publishes its exact arithmetic, worked examples, and cited primary sources directly on the page.</p>
+    <ul>
+      <li><strong>Transparent, tested math.</strong> Each calculator exposes its calculation engine to an automated unit-test suite that verifies core scenarios, edge cases, and worked-example numbers on every update.</li>
+      <li><strong>Private by design.</strong> Appliance lists, room dimensions, and income targets are computed locally in your web browser and are never sent to a Setay Labs server.</li>
+      <li><strong>Clear scope and limitations.</strong> Planning calculators are not a substitute for a licensed electrician, an ACCA Manual J HVAC load calculation, or a CPA. Each tool explicitly lists what it models and what requires professional review.</li>
+    </ul>
+    <p style="margin-bottom:0;">Learn more on our <a href="/about/">About page</a>, review how the site is funded in our <a href="/advertising-disclosure/">Advertising &amp; Affiliate Disclosure</a>, or report a formula issue through our <a href="/contact/">Contact page</a>.</p>
+  </section>
+  <!-- HUB-SECTIONS:END -->
 
   <footer>
     <nav aria-label="Site information">

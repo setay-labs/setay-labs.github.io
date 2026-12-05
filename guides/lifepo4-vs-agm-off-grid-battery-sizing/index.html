@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiFePO4 vs. AGM for Off-Grid Solar: Usable Capacity and Voltage Guide | Setay Labs</title>
+  <meta name="description" content="Practical guide to comparing LiFePO4 and AGM lead-acid batteries for off-grid solar systems, including usable depth of discharge, 12V vs. 24V vs. 48V wiring, winter peak sun hours, and MPPT sizing.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://setaylabs.org/guides/lifepo4-vs-agm-off-grid-battery-sizing/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://setaylabs.org/guides/lifepo4-vs-agm-off-grid-battery-sizing/">
+  <meta property="og:title" content="LiFePO4 vs. AGM for Off-Grid Solar: Usable Capacity and Voltage Guide | Setay Labs">
+  <meta property="og:description" content="Practical guide to comparing LiFePO4 and AGM lead-acid batteries for off-grid solar systems, including usable depth of discharge, 12V vs. 24V vs. 48V wiring, winter peak sun hours, and MPPT sizing.">
+  <meta property="og:site_name" content="Setay Labs">
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "LiFePO4 vs. AGM for Off-Grid Solar: Usable Capacity, Voltage, and Winter Sizing",
+  "description": "Practical guide to comparing LiFePO4 and AGM lead-acid batteries for off-grid solar systems, including usable depth of discharge, 12V vs. 24V vs. 48V wiring, winter peak sun hours, and MPPT sizing.",
+  "url": "https://setaylabs.org/guides/lifepo4-vs-agm-off-grid-battery-sizing/",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "Setay Labs",
+    "url": "https://setaylabs.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Setay Labs",
+    "url": "https://setaylabs.org/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<div class="container">
+  <nav class="site-nav" aria-label="Main">
+    <a class="brand" href="/">Setay Labs</a>
+    <a href="/solar-battery-calculator/">Solar</a>
+    <a href="/freelance-hourly-rate-calculator/">Freelance Rate</a>
+    <a href="/mini-split-btu-calculator/">Mini-Split</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">About</a>
+  </nav>
+  <main>
+    <p class="updated" style="margin-bottom:6px;text-transform:uppercase;letter-spacing:0.06em;color:#38bdf8;font-weight:700;">Off-Grid Solar Guide</p>
+    <h1>LiFePO4 vs. AGM for Off-Grid Solar: Usable Capacity, Voltage, and Winter Sizing</h1>
+    <p class="updated">By Setay Labs &bull; Last updated: December 4, 2026</p>
+    <p>When people build their first van, cabin, or backup solar system, the most common mistake is shopping by the amp-hour number printed on the battery label instead of the usable watt-hours the battery can actually deliver. A 200 Ah lead-acid battery and a 200 Ah lithium iron phosphate (LiFePO4) battery do not hold the same amount of usable energy, even at the same voltage. Understanding how chemistry, system voltage, and winter sunshine interact will keep you from buying either a bank that dies overnight or an array that cannot recharge it.</p>
+
+    <div class="card">
+      <p><strong>Run your own numbers:</strong> enter your appliance list, voltage, and local peak sun hours in our <a href="/solar-battery-calculator/">Off-Grid Solar &amp; Battery Bank Sizing Calculator</a>.</p>
+    </div>
+
+    <h2>1. Start with daily watt-hours, not amps</h2>
+    <p>Appliances draw power in watts, and you run them for some number of hours each day. Multiplying watts by hours gives watt-hours (Wh), which is independent of system voltage. A 45 W 12V compressor fridge that cycles on for 12 hours a day uses 540 Wh per day whether your battery bank is 12 V, 24 V, or 48 V. Add a 50 W satellite dish for 6 hours (300 Wh), 75 W of laptop and phone charging for 4 hours (300 Wh), and 30 W of cabin lighting and water pump for 5 hours (150 Wh), and you have a raw daily load of 1,290 Wh.</p>
+    <p>If your loads run through an AC inverter, conversion losses increase the energy pulled from the battery. At 85% inverter efficiency, delivering 1,290 Wh to your appliances draws <code>1,290 &divide; 0.85 = 1,517.6 Wh</code> from the battery bank. That adjusted daily load is the foundation for both battery sizing and solar array sizing.</p>
+
+    <h2>2. Why depth of discharge (DoD) changes everything</h2>
+    <p>Nominal capacity is what is printed on the battery case. Usable capacity is how much of that energy you can draw regularly without ruining the battery&rsquo;s service life.</p>
+    <ul>
+      <li><strong>AGM and flooded lead-acid (50% planning DoD).</strong> Lead-acid batteries experience sulfation and accelerated plate wear when deeply discharged. As documented by Battery University (BU-804), deep-cycle lead-acid batteries typically deliver only a few hundred cycles at 50% DoD, and far fewer if drained to 80% or 100%. For off-grid planning, 50% DoD means you must buy twice the nominal watt-hours you actually plan to use.</li>
+      <li><strong>LiFePO4 lithium (85% planning DoD).</strong> Lithium iron phosphate cells handle deep daily cycling far better than lead-acid and hold a flatter voltage curve under load. Using 85% DoD as a planning limit leaves a small reserve buffer while still delivering 70% more usable energy per nominal amp-hour than a 50% DoD lead-acid bank. Always confirm the exact recommended DoD on your specific battery&rsquo;s datasheet.</li>
+    </ul>
+
+    <div class="table-scroll">
+      <table class="guide-table">
+        <caption>Same 1,517.6 Wh/day adjusted load at 12V, 1 day of autonomy</caption>
+        <thead><tr><th>Battery Chemistry</th><th>Planning DoD</th><th>Nominal Wh Needed</th><th>12V Bank Size (rounded up)</th></tr></thead>
+        <tbody>
+          <tr><td>LiFePO4</td><td>85%</td><td>1,785.5 Wh</td><td>149 Ah</td></tr>
+          <tr><td>AGM / Lead-Acid</td><td>50%</td><td>3,035.3 Wh</td><td>253 Ah</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Notice the practical consequence: to store the exact same usable energy for one day, the 12V AGM bank requires 253 Ah of nominal capacity compared with 149 Ah for LiFePO4. Add a second day of overcast autonomy and the AGM bank jumps to 506 Ah at 12V (or 253 Ah at 24V) — a heavy, bulky stack of lead-acid batteries.</p>
+
+    <h2>3. Choosing between 12V, 24V, and 48V</h2>
+    <p>Power equals voltage multiplied by current (<code>W = V &times; A</code>). Raising the battery bank voltage does not change the watt-hours you need, but it cuts the electrical current proportionally:</p>
+    <ul>
+      <li><strong>12V systems</strong> make sense for small vans, campers, and boats where loads stay modest (generally under 1,500 W to 2,000 W of inverter draw) and many devices such as fans, lights, and fridges already run natively on 12V DC.</li>
+      <li><strong>24V systems</strong> halve the current of a 12V system for the same wattage. A 422 W solar array that needs a 44 A MPPT charge controller at 12V (including a 1.25&times; safety margin) needs only a 22 A controller at 24V.</li>
+      <li><strong>48V systems</strong> quarter the current of 12V, making them the standard choice for off-grid cabins, workshops, and whole-home backup systems running large inverters (3,000 W and above). Smaller wire gauges reduce both copper cost and voltage drop.</li>
+    </ul>
+
+    <h2>4. Sizing the solar array for the season you actually use</h2>
+    <p>A common trap is sizing solar panels using annual average sunshine. One peak sun hour equals one hour of solar irradiance at 1,000 W/m&sup2; (1 kWh/m&sup2;), not one hour of daylight. A location with 5.5 peak sun hours in July may see only 2.5 peak sun hours in December.</p>
+    <p>In addition, real solar arrays rarely produce their nameplate wattage continuously. Panel heat, dust, wiring resistance, angle mismatch, and charge controller conversion losses typically reduce real output to roughly 75% to 85% of nameplate (our calculator defaults to an 80% derate factor). For a 1,517.6 Wh adjusted daily load:</p>
+    <ul>
+      <li>At <strong>4.5 peak sun hours</strong> and 80% derate: <code>1,517.6 &divide; (4.5 &times; 0.80) = 422 W</code> minimum array.</li>
+      <li>At <strong>2.5 winter peak sun hours</strong> and 80% derate: <code>1,517.6 &divide; (2.5 &times; 0.80) = 759 W</code> minimum array.</li>
+    </ul>
+    <p>Look up your exact ZIP code and panel tilt by month in the National Laboratory of the Rockies (formerly NREL) PVWatts Calculator before buying panels.</p>
+
+    <h2>5. Cold-weather and safety details a basic calculator cannot skip</h2>
+    <ul>
+      <li><strong>Sub-freezing lithium charging.</strong> Standard LiFePO4 cells can be damaged if charged below 32&deg;F (0&deg;C). For winter use, choose batteries with a low-temperature charging cutoff in the battery management system (BMS), self-heating cells, or a heated, insulated battery box.</li>
+      <li><strong>Overcurrent protection and disconnects.</strong> Every battery bank can deliver dangerous short-circuit current. Permanent installations must use appropriately rated main fuses (such as Class T fuses for lithium banks), properly sized copper conductors, and compliant disconnects per NFPA 70 (National Electrical Code).</li>
+      <li><strong>Recovery margin after cloudy spells.</strong> A solar array sized strictly to your daily load replaces one day of use per sunny day. If you drain a two-day battery bank during a storm, you will need extra array capacity (or a backup generator) to refill the bank quickly while still powering daily loads.</li>
+    </ul>
+
+    <h2>Sources and Further Reading</h2>
+    <ul>
+      <li>National Laboratory of the Rockies (formerly NREL), <a href="https://pvwatts.nlr.gov/" rel="noopener" target="_blank">PVWatts Calculator</a>.</li>
+      <li>National Laboratory of the Rockies (formerly NREL), <a href="https://nsrdb.nlr.gov/" rel="noopener" target="_blank">National Solar Radiation Database (NSRDB)</a>.</li>
+      <li>Battery University, <a href="https://batteryuniversity.com/article/bu-804-how-to-prolong-lead-acid-batteries" rel="noopener" target="_blank">BU-804: How to Prolong Lead-Acid Batteries</a>.</li>
+      <li>Battery University, <a href="https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries" rel="noopener" target="_blank">BU-808: How to Prolong Lithium-Based Batteries</a>.</li>
+      <li>National Fire Protection Association, <a href="https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70" rel="noopener" target="_blank">NFPA 70: National Electrical Code</a>.</li>
+    </ul>
+    <p><a class="guide-cta" href="/solar-battery-calculator/">Open the Solar &amp; Battery Calculator &rarr;</a></p>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="Site information">
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="/advertising-disclosure/">Advertising &amp; Affiliate Disclosure</a>
+    </nav>
+    <p>&copy; 2026 Setay Labs &bull; Free, browser-based calculators</p>
+  </footer>
+</div>
+</body>
+</html>
