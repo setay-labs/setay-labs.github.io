@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7444032522988220" crossorigin="anonymous"></script>
+  <title>Mini-Split Electrical Disconnect, Whip &amp; Breaker Guide | Setay Labs</title>
+  <meta name="description" content="How to size mini-split heat pump circuits using MCA and MOP nameplate ratings, select fused vs non-fused NEC 440.14 disconnects, wire liquidtight whips, and run 14/4 communication cable.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://setaylabs.org/guides/mini-split-electrical-disconnect-and-breaker-guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://setaylabs.org/guides/mini-split-electrical-disconnect-and-breaker-guide/">
+  <meta property="og:title" content="Mini-Split Electrical Disconnect, Whip &amp; Breaker Guide | Setay Labs">
+  <meta property="og:description" content="How to size mini-split heat pump circuits using MCA and MOP nameplate ratings, select fused vs non-fused NEC 440.14 disconnects, wire liquidtight whips, and run 14/4 communication cable.">
+  <meta property="og:site_name" content="Setay Labs">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Mini-Split Electrical Disconnect, Whip & Breaker Guide",
+    "description": "How to size mini-split heat pump circuits using MCA and MOP nameplate ratings, select fused vs non-fused NEC 440.14 disconnects, wire liquidtight whips, and run 14/4 communication cable.",
+    "url": "https://setaylabs.org/guides/mini-split-electrical-disconnect-and-breaker-guide/",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "author": {
+      "@type": "Organization",
+      "name": "Setay Labs",
+      "url": "https://setaylabs.org/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Setay Labs",
+      "url": "https://setaylabs.org/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<div class="container">
+  <nav class="site-nav" aria-label="Main">
+    <a class="brand" href="/">Setay Labs</a>
+    <a href="/#calculators">Calculators</a>
+    <a href="/#electrical-trades">Electrical &amp; Trades</a>
+    <a href="/#finance-tax">Finance &amp; Tax</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">About</a>
+  </nav>
+
+  <main>
+    <p class="eyebrow">HVAC &amp; NEC Article 440 Guide</p>
+    <h1>Mini-Split Electrical Disconnect, Whip &amp; Breaker Guide</h1>
+    <p class="updated">Published December 20, 2026 &bull; Electrical planning for ductless heat pumps</p>
+
+    <div class="card">
+      <p><strong>Scope &amp; Safety Notice:</strong> Planning reference only &mdash; consult a licensed electrician and local AHJ before installing or modifying electrical circuits; see our <a href="/terms/">Terms of Use</a>.</p>
+    </div>
+
+    <p>Once you have calculated your room heating and cooling loads with our <a href="/mini-split-btu-calculator/">Mini-Split BTU Calculator</a> and reviewed our <a href="/guides/mini-split-sizing-and-installation-checklist/">Mini-Split Sizing and Installation Checklist</a>, the next step is preparing the outdoor electrical circuit. Unlike standard household outlets, ductless inverter heat pumps fall under <strong>NEC Article 440 (Air-Conditioning and Refrigerating Equipment)</strong>, which uses specialized nameplate ratings that often confuse DIYers and general contractors.</p>
+
+    <p>Understanding how to read the condenser data plate prevents two expensive mistakes: undersizing the wire so it fails inspection, or oversizing the breaker and voiding the compressor warranty.</p>
+
+    <h2>1. Reading the Condenser Nameplate: RLA, LRA, MCA, and MOP</h2>
+    <p>Every outdoor mini-split condenser carries a metallic specification label listing four key amperage values:</p>
+    <ul>
+      <li><strong>RLA (Rated Load Amps):</strong> The nominal current the compressor draws under standard full-load operating conditions.</li>
+      <li><strong>LRA (Locked Rotor Amps):</strong> The brief inrush current if the compressor stalls at startup. Inverter-driven mini-splits ramp smoothly using variable-frequency drives, so their startup surge is far lower than older single-stage central AC units.</li>
+      <li><strong>MCA (Minimum Circuit Ampacity):</strong> The minimum continuous current rating required for the branch-circuit <strong>conductors (wire)</strong>, already factoring in the NEC 125% motor-load multiplier plus fan motor amps.</li>
+      <li><strong>MOP or MOCP (Maximum Overcurrent Protection):</strong> The <strong>maximum</strong> allowable fuse or circuit breaker rating protecting the unit.</li>
+    </ul>
+
+    <h2>2. Why Wire Size Follows MCA While Breaker Size Follows MOP</h2>
+    <p>Under general NEC rules (Article 240), you expect a 15-amp wire to sit on a 15-amp breaker and a 20-amp wire on a 20-amp breaker. Under <strong>NEC Article 440</strong>, HVAC circuits are sized differently: <strong>wire ampacity must meet or exceed MCA</strong>, while the <strong>breaker or fuse cannot exceed MOP</strong> (and is often one standard size larger than the wire's normal rating).</p>
+
+    <p>For example, suppose an 18,000 BTU 240V mini-split nameplate lists <strong>MCA = 15 A</strong> and <strong>MOP = 25 A</strong>. Because 14 AWG copper is rated for 15 A (60&deg;C NM-B) and 20 A (75&deg;C THHN), 14 AWG technically satisfies the 15 A MCA, though most electricians pull <strong>12 AWG copper</strong> (20 A / 25 A) for durability and lower voltage drop. Meanwhile, the breaker at the main panel can be 20 A or 25 A &mdash; never 30 A, because 30 A exceeds the 25 A MOP limit.</p>
+
+    <p>Why does the NEC allow a 25 A breaker on a circuit with 15 A MCA? Because the mini-split itself contains internal overload and inverter current-limiting protection. The breaker's job is short-circuit and ground-fault protection, not thermal motor overload protection.</p>
+
+    <div class="table-scroll">
+      <table class="guide-table">
+        <caption>Typical Mini-Split Electrical Requirements by Capacity (Verify Exact Nameplate)</caption>
+        <thead>
+          <tr>
+            <th>System Capacity</th>
+            <th>Voltage</th>
+            <th>Typical MCA</th>
+            <th>Typical MOP</th>
+            <th>Common Wire &amp; Breaker Pairing</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>9,000 &ndash; 12,000 BTU (115V)</td>
+            <td>120V 1-Pole</td>
+            <td>14 &ndash; 18 A</td>
+            <td>20 &ndash; 25 A</td>
+            <td>12 AWG Cu on 20 A 1-Pole Breaker</td>
+          </tr>
+          <tr>
+            <td>9,000 &ndash; 12,000 BTU (230V)</td>
+            <td>240V 2-Pole</td>
+            <td>9 &ndash; 12 A</td>
+            <td>15 A</td>
+            <td>14 or 12 AWG Cu on 15 A 2-Pole Breaker</td>
+          </tr>
+          <tr>
+            <td>18,000 BTU Single-Zone</td>
+            <td>240V 2-Pole</td>
+            <td>15 &ndash; 18 A</td>
+            <td>25 A</td>
+            <td>12 AWG Cu on 20 A or 25 A 2-Pole Breaker</td>
+          </tr>
+          <tr>
+            <td>24,000 BTU Single-Zone</td>
+            <td>240V 2-Pole</td>
+            <td>18 &ndash; 22 A</td>
+            <td>30 &ndash; 35 A</td>
+            <td>10 AWG Cu on 30 A 2-Pole Breaker</td>
+          </tr>
+          <tr>
+            <td>36,000 &ndash; 48,000 BTU Multi-Zone</td>
+            <td>240V 2-Pole</td>
+            <td>28 &ndash; 40 A</td>
+            <td>45 &ndash; 60 A</td>
+            <td>8 AWG THHN Cu on 45 A or 50 A 2-Pole Breaker</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. 120V vs. 240V Single-Zone and Multi-Zone Circuits</h2>
+    <p>Entry-level 9,000 and 12,000 BTU mini-splits are available in both 120V (single-pole breaker, hot + neutral + ground) and 240V (two-pole breaker, two hots + ground) versions. Whenever you have two open breaker slots in your panel, <strong>choose 240V</strong>:</p>
+    <ul>
+      <li><strong>Half the Amperage:</strong> Delivering 1,800 watts at 240V draws 7.5 A instead of 15 A at 120V, allowing smaller wire and lower voltage drop on long runs.</li>
+      <li><strong>Better Panel Balance:</strong> A 240V load draws equally across both utility legs, avoiding neutral imbalance.</li>
+      <li><strong>Multi-Zone Systems:</strong> Virtually all 2-zone to 5-zone condensers (18,000 to 48,000+ BTU) require a dedicated 208/230V 2-pole circuit. In a multi-zone setup, you only run main power to the <strong>outdoor condenser</strong>; the indoor air handlers receive their power from the outdoor unit via the interconnecting cable.</li>
+    </ul>
+
+    <h2>4. Weatherproof Disconnects Within Sight (NEC 440.14)</h2>
+    <p>Under <strong>NEC 440.14</strong>, a disconnecting means must be installed <strong>within sight from and readily accessible</strong> from the outdoor HVAC equipment. "Within sight" means visible and not more than <strong>50 feet</strong> away, though standard practice is mounting a NEMA 3R weatherproof disconnect box on the exterior wall directly beside the condenser (avoiding mounting it directly behind the unit where service access is blocked).</p>
+
+    <p>Should you buy a <strong>non-fused</strong> or <strong>fused</strong> disconnect?</p>
+    <ul>
+      <li><strong>Non-Fused Pull-Out Disconnect (Most Common):</strong> A 60 A non-fused AC disconnect is simply a heavy-duty weatherproof switch. Use a non-fused disconnect whenever your main panel breaker already matches or is below the condenser's MOP rating (for example, a 25 A breaker for a unit with MOP = 25 A).</li>
+      <li><strong>Fused Disconnect:</strong> Required if your feeder breaker is larger than the unit's MOP &mdash; for instance, if an existing 60 A subpanel or circuit feeds a disconnect, you install 25 A time-delay fuses inside the disconnect to cap overcurrent protection at the nameplate MOP. Also check whether the manufacturer explicitly mandates HACR-rated breakers or fuses.</li>
+    </ul>
+
+    <figure class="diagram-figure">
+      <svg viewBox="0 0 760 290" width="100%" height="auto" role="img" aria-labelledby="ms-diag-title ms-diag-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="ms-diag-title">Mini-Split Electrical and Communication Wiring Path</title>
+        <desc id="ms-diag-desc">Diagram showing 2-pole breaker at main panel feeding a NEMA 3R disconnect within sight, a liquidtight flex whip to the outdoor condenser, and 14/4 shielded cable from condenser to indoor head.</desc>
+        <rect x="0" y="0" width="760" height="290" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+        <text x="24" y="34" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Mini-Split Power &amp; Control Architecture (NEC Article 440)</text>
+
+        <!-- Main Panel -->
+        <rect x="24" y="68" width="145" height="130" rx="8" fill="#FFFFFF" stroke="#0F4C81" stroke-width="2"/>
+        <text x="96" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F4C81">Main Panel</text>
+        <rect x="42" y="114" width="108" height="40" rx="5" fill="#0F4C81"/>
+        <text x="96" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Breaker &le; MOP</text>
+        <text x="96" y="178" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">Wire &ge; MCA</text>
+
+        <!-- Cable to Disconnect -->
+        <line x1="169" y1="134" x2="232" y2="134" stroke="#0F4C81" stroke-width="4"/>
+        <text x="200" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0F4C81">240V</text>
+
+        <!-- Disconnect -->
+        <rect x="232" y="68" width="145" height="130" rx="8" fill="#FFFFFF" stroke="#0F4C81" stroke-width="2"/>
+        <text x="304" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F4C81">NEMA 3R Box</text>
+        <text x="304" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#0F172A">Disconnect</text>
+        <text x="304" y="142" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">Within Sight (&le; 50 ft)</text>
+        <text x="304" y="178" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0F766E">NEC 440.14</text>
+
+        <!-- Whip -->
+        <path d="M 377 134 Q 410 175 442 134" fill="none" stroke="#0F766E" stroke-width="4"/>
+        <text x="410" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0F766E">LFNC Whip</text>
+        <text x="410" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#0F172A">&le; 6 ft flex</text>
+
+        <!-- Condenser -->
+        <rect x="442" y="68" width="140" height="130" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+        <text x="512" y="98" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F766E">Outdoor</text>
+        <text x="512" y="116" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F766E">Condenser</text>
+        <text x="512" y="145" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">L1, L2, Ground</text>
+        <text x="512" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">1, 2, 3, GND Out</text>
+
+        <!-- 14/4 Comm Cable -->
+        <line x1="582" y1="134" x2="635" y2="134" stroke="#0F172A" stroke-width="3" stroke-dasharray="6 4"/>
+        <text x="608" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0F172A">14/4</text>
+
+        <!-- Indoor Head -->
+        <rect x="635" y="68" width="102" height="130" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+        <text x="686" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Indoor</text>
+        <text x="686" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Head</text>
+        <text x="686" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">Power +</text>
+        <text x="686" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">Data</text>
+
+        <text x="24" y="242" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">Tip: Do not forget a dedicated 120V GFCI service receptacle within 25 ft of the outdoor unit (NEC 210.63).</text>
+        <text x="24" y="262" font-family="system-ui, sans-serif" font-size="11" fill="#0F172A">Keep 14/4 communication cable continuous without splices to prevent inverter communication errors.</text>
+      </svg>
+      <figcaption>End-to-end mini-split electrical path from main breaker panel through NEMA 3R disconnect, liquidtight whip, outdoor condenser, and 14/4 indoor head cable.</figcaption>
+    </figure>
+
+    <h2>5. Liquidtight Flex Conduit Whips &amp; Service Receptacles</h2>
+    <p>From the bottom or side knockout of the disconnect box to the outdoor condenser's electrical compartment, installers use a <strong>liquidtight flexible conduit whip</strong> (LFNC-B nonmetallic or LFMC metallic), typically 1/2-inch or 3/4-inch diameter and 4 to 6 feet long. Pre-assembled 1/2-inch whips usually contain 10 AWG THHN conductors (two hots and one green ground), which covers units up to 30 A. If your unit requires 8 AWG conductors, build a custom 3/4-inch whip with 8 AWG THHN.</p>
+
+    <p>One code requirement that frequently triggers re-inspections is <strong>NEC 210.63</strong>: a 120V 15 A or 20 A GFCI-protected receptacle must be located on the same level and within <strong>25 feet</strong> of the outdoor HVAC unit so technicians can plug in vacuum pumps and recovery machines. An existing outdoor patio outlet within 25 feet satisfies this rule; otherwise, add one while the electrician is on site.</p>
+
+    <h2>6. 14/4 Shielded Communication Cable Between Outdoor and Indoor Units</h2>
+    <p>Most inverter mini-splits connect each indoor air handler to the outdoor condenser with a <strong>4-conductor stranded cable (typically 14/4 AWG tray cable or shielded SOOW/TC-ER)</strong>. Two conductors deliver power to the indoor blower fan and louver motors, one carries serial data communication between the indoor and outdoor control boards, and the fourth is the equipment ground.</p>
+
+    <p>Follow three field rules for the 14/4 cable:</p>
+    <ol>
+      <li><strong>No Splices:</strong> Run one continuous, unbroken length inside the line-set cover from the outdoor terminals to the indoor head. Splices or wire nuts in the middle of the wall invite moisture ingress and voltage noise that cause communication fault codes.</li>
+      <li><strong>Use Stranded Wire with Fork Terminals:</strong> Solid 14/4 Romex is rigid, harder to route through tight wall sleeves, and prone to loosening under vibration. Stranded 14/4 cable with properly crimped insulated fork/spade terminals ensures a tight, reliable connection at both terminal blocks.</li>
+      <li><strong>Match Terminal Numbers Exactly:</strong> Double-check terminals 1, 2, 3, and Ground at both ends. Swapping the communication wire with a hot leg can permanently damage the inverter control board on initial power-up.</li>
+    </ol>
+
+    <h2>Sources and Further Reading</h2>
+    <ul>
+      <li>National Fire Protection Association: <a href="https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70" rel="noopener" target="_blank">NFPA 70: National Electrical Code (Article 440 &amp; 210.63)</a>.</li>
+      <li>U.S. Environmental Protection Agency: <a href="https://www.energystar.gov/products/air_source_heat_pumps" rel="noopener" target="_blank">ENERGY STAR Air-Source Heat Pumps</a>.</li>
+      <li>Air Conditioning Contractors of America (ACCA): <a href="https://www.acca.org/standards/technical-manuals/manual-j" rel="noopener" target="_blank">Manual J Residential Load Calculation</a>.</li>
+    </ul>
+
+    <p><a class="guide-cta" href="/mini-split-btu-calculator/">Open the Mini-Split BTU Calculator &rarr;</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Site information">
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <a href="/advertising-disclosure/">Advertising &amp; Affiliate Disclosure</a>
+    </nav>
+    <p>&copy; 2026 Setay Labs &bull; Free, browser-based calculators</p>
+  </footer>
+</div>
+</body>
+</html>
