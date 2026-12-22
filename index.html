@@ -30,7 +30,7 @@
   "@type": "CollectionPage",
   "name": "Setay Labs — Engineering, Trade & Finance Calculators",
   "url": "https://setaylabs.org/",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-21",
   "description": "Directory of 10 transparent, 100% client-side engineering, electrical, home trade, and workplace finance calculators and 13 reference guides by Setay Labs.",
   "mainEntity": {
     "@type": "ItemList",
@@ -352,6 +352,47 @@
     .tool-card:hover .tool-cta { background-color: var(--accent-hover); }
 
     /* HUB-CONTENT:START */
+    .workbooks-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    @media (min-width: 720px) { .workbooks-grid { grid-template-columns: 1fr 1fr; } }
+    .workbook-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+      min-width: 0;
+    }
+    .workbook-card .tool-title { font-size: 1.12rem; margin-bottom: 8px; }
+    .workbook-card .tool-desc { margin-bottom: 12px; }
+    .workbook-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    .wb-btn-primary, .wb-btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      flex: 1 1 130px;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .wb-btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+    }
+    .wb-btn-primary:hover { background-color: var(--accent-hover); border-color: var(--accent-hover); color: #ffffff; }
+    .wb-btn-secondary {
+      background-color: var(--surface-subtle);
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+    }
+    .wb-btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
     .hub-section { margin: 40px 0; }
     .hub-section h2 { font-size: 1.45rem; font-weight: 800; color: var(--text-main); margin-bottom: 8px; }
     .hub-section > p { color: var(--text-muted); margin-bottom: 18px; max-width: 780px; }
@@ -419,6 +460,7 @@
     <a href="/#electrical-trades">Electrical &amp; Trades</a>
     <a href="/#finance-tax">Finance &amp; Tax</a>
     <a href="/guides/">Guides</a>
+    <a href="/#workbooks">Workbooks</a>
     <a href="/about/">About</a>
   </nav>
 
@@ -622,6 +664,81 @@
       </div>
     </section>
   </main>
+
+  <section class="hub-section" id="workbooks" aria-labelledby="workbooksHeading">
+    <h2 id="workbooksHeading">Pro Excel &amp; Google Sheets Workbooks (4 Templates)</h2>
+    <p>Need a ready-to-run spreadsheet system for your business? Setay Labs also publishes one-time-purchase Excel (.xlsx) and native Google Sheets templates&mdash;universal formulas only, zero VBA macros, zero subscriptions. Browse our <a href="https://www.etsy.com/shop/SetayLabsDigital" target="_blank" rel="noopener">Etsy shop</a> or <a href="https://setaylabs.gumroad.com/" target="_blank" rel="noopener">Gumroad store</a>.</p>
+    <div class="workbooks-grid">
+      <article class="workbook-card">
+        <div>
+          <div class="tool-meta"><span class="tool-category">Job Costing</span></div>
+          <h3 class="tool-title">Contractor Job Costing &amp; Change-Order Workbook</h3>
+          <p class="tool-desc">Track estimate-to-actual job profitability, crew labor burden with 1.5x overtime, approved vs. pending change orders, and subcontractor 1099s.</p>
+          <ul class="tool-features">
+            <li>9 Tabs</li>
+            <li>200 Jobs</li>
+            <li>2,000 Cost &amp; Labor Rows</li>
+            <li>Burdened Rates &amp; 1.5x OT</li>
+          </ul>
+        </div>
+        <div class="workbook-actions">
+          <a class="wb-btn-primary" href="https://www.etsy.com/listing/4645266205" target="_blank" rel="noopener">View on Etsy &rarr;</a>
+          <a class="wb-btn-secondary" href="https://setaylabs.gumroad.com/l/contractor-job-costing" target="_blank" rel="noopener">View on Gumroad &rarr;</a>
+        </div>
+      </article>
+      <article class="workbook-card">
+        <div>
+          <div class="tool-meta"><span class="tool-category">Tax &amp; 1099-NEC</span></div>
+          <h3 class="tool-title">2026 Contractor Schedule C, 1099-NEC &amp; Quarterly Tax Workbook</h3>
+          <p class="tool-desc">Automate Schedule C bookkeeping, 2026 H1/H2 split-year IRS mileage, 50% meal caps, $2,000 1099-NEC tracking, and Form 1040-ES quarterly tax estimates.</p>
+          <ul class="tool-features">
+            <li>8 Tabs</li>
+            <li>2026 H1/H2 Mileage</li>
+            <li>$2,000 1099-NEC</li>
+            <li>Form 1040-ES</li>
+          </ul>
+        </div>
+        <div class="workbook-actions">
+          <a class="wb-btn-primary" href="https://www.etsy.com/listing/4645956127/2026-contractor-schedule-c-bookkeeping" target="_blank" rel="noopener">View on Etsy &rarr;</a>
+          <a class="wb-btn-secondary" href="https://setaylabs.gumroad.com/l/contractor-schedule-c-tax" target="_blank" rel="noopener">View on Gumroad &rarr;</a>
+        </div>
+      </article>
+      <article class="workbook-card">
+        <div>
+          <div class="tool-meta"><span class="tool-category">Estimating &amp; Billing</span></div>
+          <h3 class="tool-title">Contractor Estimate, Client Proposal &amp; Progress-Billing Workbook</h3>
+          <p class="tool-desc">Build internal bids with markup vs. margin math, print 1-page client proposals that hide internal costs, and track progress draws, retainage, and AR aging.</p>
+          <ul class="tool-features">
+            <li>8 Tabs</li>
+            <li>Hidden-Markup Proposal</li>
+            <li>Progress Draws &amp; Retainage</li>
+            <li>AR Aging</li>
+          </ul>
+        </div>
+        <div class="workbook-actions">
+          <a class="wb-btn-primary" href="https://www.etsy.com/listing/4645962575/contractor-estimate-client-proposal-and" target="_blank" rel="noopener">View on Etsy &rarr;</a>
+          <a class="wb-btn-secondary" href="https://setaylabs.gumroad.com/l/contractor-estimate-invoice" target="_blank" rel="noopener">View on Gumroad &rarr;</a>
+        </div>
+      </article>
+      <article class="workbook-card">
+        <div>
+          <div class="tool-meta"><span class="tool-category">Real Estate Rehab</span></div>
+          <h3 class="tool-title">Rehab SOW, Fix &amp; Flip &amp; Hard-Money Draw Analyzer</h3>
+          <p class="tool-desc">Underwrite 70% Rule MAO and BRRRR DSCR, manage up to 500 SOW budget lines and 200 change orders, and track 5-phase hard-money lender draws.</p>
+          <ul class="tool-features">
+            <li>8 Tabs</li>
+            <li>70% MAO &amp; BRRRR DSCR</li>
+            <li>500 SOW Rows</li>
+            <li>5-Phase Lender Draws</li>
+          </ul>
+        </div>
+        <div class="workbook-actions">
+          <a class="wb-btn-primary" href="https://www.etsy.com/listing/4645966571/fix-and-flip-rehab-estimator-scope-of" target="_blank" rel="noopener">View on Etsy &rarr;</a>
+          <a class="wb-btn-secondary" href="https://setaylabs.gumroad.com/l/rehab-sow-flip-analyzer" target="_blank" rel="noopener">View on Gumroad &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <!-- HUB-SECTIONS:START -->
   <section class="hub-section" aria-labelledby="guidesHeading">
